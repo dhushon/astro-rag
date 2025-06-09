@@ -1,0 +1,34 @@
+---
+// File: src/pages/index.astro
+import App from "../App";
+import Layout from "../layouts/Layout.astro";
+---
+
+<Layout title="AI-Powered Knowledge Base | Astro RAG">
+  <main class="container mx-auto px-4 py-8">
+    <section class="hero mb-12 text-center">
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Your AI Knowledge Assistant</h1>
+      <p class="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
+        Ask questions about your documents and get accurate answers powered by RAG technology
+      </p>
+      <div class="bg-white rounded-lg shadow-lg p-6 max-w-4xl mx-auto">
+        <App client:load />
+      </div>
+    </section>
+
+    <section class="features grid md:grid-cols-3 gap-8 my-16">
+      <div class="feature-card bg-white p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-3">Contextual Answers</h3>
+        <p>Get responses based on your specific document context for higher accuracy</p>
+      </div>
+      <div class="feature-card bg-white p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-3">Natural Conversations</h3>
+        <p>Chat naturally with an AI that understands the nuance of your questions</p>
+      </div>
+      <div class="feature-card bg-white p-6 rounded-lg shadow-md">
+        <h3 class="text-xl font-semibold mb-3">Private & Secure</h3>
+        <p>Your documents and conversations remain private and secure</p>
+      </div>
+    </section>
+  </main>
+</Layout>
